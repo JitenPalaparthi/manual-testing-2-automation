@@ -24,4 +24,22 @@ node --version
 npm  --version
 npm install -g typescript # official typescript compiler
 tsc --version
+
+npx tsx 1-demo/main.ts
+node 1-demo/main.ts 
+tsc 1-demo/main.ts && node main.js
+
+# if more files are there like example 4 run the below command
+npx tsx main.ts
+
+# otherwise need to compile the module as --commonjs and then run node main.js
+tsc main.ts --module commonjs 
+tsc main.ts --module es2020
+
 ```
+
+node 
+npm  --> Node package manager
+npx  -> Node package execution 
+nvm  -> node version manager
+tsc  -> typescript compailer
